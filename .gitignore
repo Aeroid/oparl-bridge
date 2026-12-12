@@ -12,3 +12,10 @@ venv/
 oparl_cookies.json
 wikidata_cache.json
 oparl-bridge-*.tar.gz
+
+# Claude Code: private project notes, never commit
+CLAUDE.local.md
+LOG.md
+TOPIC_*.md
+CLAUDE.md.bak-*
+.claude/

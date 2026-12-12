@@ -1,5 +1,9 @@
 # oparl-bridge — Project Context for AI Sessions
 
+> **Maintenance:** This file is the shared, public project context (architecture, commands,
+> conventions). Personal environment notes, open TODOs and operational gotchas belong in
+> `CLAUDE.local.md`, session history in `LOG.md`; both are gitignored and must never be committed.
+
 ## What this is
 oparl-bridge is an OParl 1.1-compatible API gateway that scrapes German municipal
 information systems running on ALLRIS (cc-eGov/Somacos) and exposes them as a
