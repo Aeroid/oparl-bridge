@@ -9,7 +9,7 @@ description = "OParl 1.1-compatible API gateway for ALLRIS municipal information
 readme = "README.md"
 license = { file = "LICENSE" }
 authors = [{ name = "Gunnar Klauberg" }]
-requires-python = ">=3.11"
+requires-python = ">=3.11.5"
 dependencies = [
     "fastapi>=0.111.0",
     "uvicorn[standard]>=0.30.0",
